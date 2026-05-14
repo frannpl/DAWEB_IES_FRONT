@@ -17,3 +17,5 @@ export class ProfesorDetalle {
     this.cerrar.emit();
   }
 }
+
+

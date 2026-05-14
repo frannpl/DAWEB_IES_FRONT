@@ -18,3 +18,5 @@ export class AlumnoDetalle {
     this.cerrar.emit();
   }
 }
+
+

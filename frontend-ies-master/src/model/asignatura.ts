@@ -19,3 +19,5 @@ export class Asignatura {
     set profesor(value: Profesor) { this._profesor = value; }
     
 }
+
+

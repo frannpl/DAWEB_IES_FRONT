@@ -26,10 +26,12 @@ export class Matriculas implements OnInit {
     })
   }
 
-  // Al hacer click, pedimos la matricula completa por ID
+  
   seleccionar(m: Matricula) {
     this.matriculaService.getMatriculaById(m.idMat).subscribe(data => {
       this.matriculaSeleccionada = data;
     });
   }
 }
+
+

@@ -21,7 +21,7 @@
         </tr>
       </thead>
       <tbody>
-        <!-- Añadimos el evento (click) para seleccionar al alumno -->
+        
         @for (alumno of alumnos; track alumno.id) {
           <tr (click)="seleccionar(alumno)" style="cursor: pointer;">
             <td class="id-tag">#{{ alumno.id }}</td>
@@ -38,9 +38,10 @@
     </table>
   </div>
 
-  <!-- PASO CLAVE: Usamos el componente hijo y escuchamos el evento (cerrar) -->
+  
   <app-alumno-detalle 
     [alumno]="alumnoSeleccionado" 
     (cerrar)="alumnoSeleccionado = null">
   </app-alumno-detalle>
 </div>
+

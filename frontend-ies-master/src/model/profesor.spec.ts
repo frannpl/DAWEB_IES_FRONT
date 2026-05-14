@@ -5,3 +5,5 @@ describe('Profesor', () => {
     expect(new Profesor()).toBeTruthy();
   });
 });
+
+

@@ -19,9 +19,12 @@ export class AsignaturaService {
     return this._httpClient.get<Asignatura[]>(this.baseUrl);
   }
 
-  // Nuevo metodo para el detalle
+  
   getAsignaturaById(id: number): Observable<Asignatura>{
     return this._httpClient.get<Asignatura>(this.baseUrl + "/" + id);
   }
 
 }
+
+
+

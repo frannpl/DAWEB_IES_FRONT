@@ -17,3 +17,5 @@ export class MatriculaDetalle {
     this.cerrar.emit();
   }
 }
+
+

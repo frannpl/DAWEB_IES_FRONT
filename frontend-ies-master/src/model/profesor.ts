@@ -17,3 +17,5 @@ export class Profesor {
     set especialidad(value: string) { this._especialidad = value; }
     
 }
+
+

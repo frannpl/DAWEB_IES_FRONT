@@ -30,3 +30,5 @@ export class Asignaturas implements OnInit {
     this.asignaturaSeleccionada = a;
   }
 }
+
+

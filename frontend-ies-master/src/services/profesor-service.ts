@@ -19,9 +19,11 @@ export class ProfesorService {
     return this._httpClient.get<Profesor[]>(this.baseUrl);
   }
 
-  // Nuevo metodo para el detalle
+  
   getProfesorById(id: number): Observable<Profesor>{
     return this._httpClient.get<Profesor>(this.baseUrl + "/" + id);
   }
 
 }
+
+

@@ -47,7 +47,7 @@
 }
 
 .asig-avatar {
-  background: linear-gradient(135deg, #f59e0b, #d97706) !important; /* Ámbar para asignaturas */
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important; 
 }
 
 .avatar {
@@ -75,3 +75,5 @@
 .value.highlight { color: #d97706; }
 
 .detalle-footer .btn-primary { width: 100%; padding: 0.75rem; background-color: #f59e0b; border: none; color: white; border-radius: 12px; font-weight: 700; cursor: pointer; }
+
+

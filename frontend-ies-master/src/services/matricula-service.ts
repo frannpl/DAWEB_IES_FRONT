@@ -13,14 +13,16 @@ export class MatriculaService {
 
   constructor(private http: HttpClient) { }
 
-  // Para sacar todas las matriculas
+  
   getMatriculas(): Observable<Matricula[]> {
     return this.http.get<Matricula[]>(this.baseURL);
   }
 
-  // Para sacar solo una matricula por su id
+  
   getMatriculaById(id: number): Observable<Matricula> {
     return this.http.get<Matricula>(this.baseURL + "/" + id);
   }
 }
+
+
 

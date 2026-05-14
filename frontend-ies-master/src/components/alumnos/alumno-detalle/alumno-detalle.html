@@ -1,7 +1,7 @@
-<!-- El overlay es el fondo oscuro -->
+
 @if (alumno) {
   <div class="modal-overlay" (click)="onCerrar()">
-    <!-- El stopPropagation es para que no se cierre al pinchar dentro de la tarjeta -->
+    
     <div class="detalle-card" (click)="$event.stopPropagation()">
       
       <button class="close-btn" (click)="onCerrar()">×</button>
@@ -39,4 +39,6 @@
     </div>
   </div>
 }
+
+
 

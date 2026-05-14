@@ -4,7 +4,7 @@
   left: 0;
   width: 100vw;
   height: 100vh;
-  background: rgba(15, 23, 42, 0.7); /* Fondo oscuro semitransparente */
+  background: rgba(15, 23, 42, 0.7); 
   backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
@@ -131,3 +131,5 @@
   width: 100%;
   padding: 0.75rem;
 }
+
+

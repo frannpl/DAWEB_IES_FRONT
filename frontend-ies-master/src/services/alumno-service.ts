@@ -18,8 +18,10 @@ export class AlumnoService {
     return this._httpClient.get<Alumno[]>(this.baseUrl);
   }
 
-  // Nuevo metodo para el detalle
+  
   getAlumnoById(id: number): Observable<Alumno>{
     return this._httpClient.get<Alumno>(this.baseUrl + "/" + id);
   }
 }
+
+

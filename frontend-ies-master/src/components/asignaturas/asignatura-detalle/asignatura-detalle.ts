@@ -17,3 +17,5 @@ export class AsignaturaDetalle {
     this.cerrar.emit();
   }
 }
+
+

@@ -30,7 +30,7 @@ export class Profesores implements OnInit {
     });
   }
 
-  // Al pulsar en un profesor de la tabla, buscamos su detalle en el servidor
+  
   seleccionar(p: Profesor) {
     this.profesorService.getProfesorById(p.id).subscribe({
       next: (data) => {
@@ -40,3 +40,5 @@ export class Profesores implements OnInit {
     });
   }
 }
+
+

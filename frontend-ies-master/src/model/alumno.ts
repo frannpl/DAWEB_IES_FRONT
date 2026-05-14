@@ -17,3 +17,5 @@ export class Alumno {
     set ipasen(value: string) { this._ipasen = value; }
     
 }
+
+
