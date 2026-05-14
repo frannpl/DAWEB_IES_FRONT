@@ -1,0 +1,39 @@
+@if (asignatura) {
+  <div class="modal-overlay" (click)="onCerrar()">
+    <div class="detalle-card" (click)="$event.stopPropagation()">
+      <button class="close-btn" (click)="onCerrar()">×</button>
+  
+      <div class="detalle-header">
+        <div class="avatar asig-avatar">{{ asignatura.nombre.charAt(0) }}</div>
+        <div class="header-info">
+          <h3>{{ asignatura.nombre }}</h3>
+          <span class="status-badge asig-badge">Oferta Educativa</span>
+        </div>
+      </div>
+  
+      <div class="detalle-body">
+        <div class="info-group">
+          <label>ID Asignatura</label>
+          <div class="value">#{{ asignatura.id }}</div>
+        </div>
+        <div class="info-group">
+          <label>Nombre</label>
+          <div class="value">{{ asignatura.nombre }}</div>
+        </div>
+        <div class="info-group">
+          <label>Horas Totales</label>
+          <div class="value">{{ asignatura.horas }} h/semana</div>
+        </div>
+        <div class="info-group">
+          <label>Código Interno</label>
+          <div class="value highlight">ASIG-{{ asignatura.id }}00</div>
+        </div>
+      </div>
+  
+      <div class="detalle-footer">
+        <button class="btn-primary" (click)="onCerrar()">Cerrar Detalles</button>
+      </div>
+    </div>
+  </div>
+}
+
