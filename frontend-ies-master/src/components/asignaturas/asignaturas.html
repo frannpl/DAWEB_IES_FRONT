@@ -31,6 +31,11 @@
             <td>
               <span class="badge-pill" style="background: #fffbeb; color: #d97706; border-color: #fef3c7;">{{ a.horas }} horas/semana</span>
             </td>
+            <td>
+              <button (click)="verAlumnos(a, $event)" class="badge-pill" style="background: #fffbeb; color: #d97706; border: 1px solid #fef3c7; cursor: pointer; transition: all 0.2s;" title="Mostrar Alumnos">
+                Ver Alumnos
+              </button>
+            </td>
           </tr>
         }
       </tbody>
@@ -39,7 +44,7 @@
 
   <app-asignatura-detalle 
     [asignatura]="asignaturaSeleccionada" 
+    [cargarAlumnos]="cargarAlumnosInmediatamente"
     (cerrar)="asignaturaSeleccionada = null">
   </app-asignatura-detalle>
 </div>
-
